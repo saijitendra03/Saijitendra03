@@ -15,6 +15,7 @@ I turn messy operational data into clean, validated reporting that teams can tru
 | Project | Tools | Status |
 |---|---|---|
 | Detecting Cyber Attacks in Water Distribution Systems (MSc dissertation) | Python, scikit-learn, XGBoost, SHAP | ✅ Complete |
+| [UK Retail Sales Analysis](https://github.com/saijitendra03/uk-retail-sales-analysis): why revenue fell 15% in July 2010 (525k sales lines) | Excel, Power Query, Pivot tables | ✅ Complete |
 
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sai-jitendra-kodamasimham) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saijitendra123uk@gmail.com)
