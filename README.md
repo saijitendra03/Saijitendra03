@@ -1,15 +1,14 @@
 # Hi, I'm Sai 👋
-**Data Analyst** in London | MSc Computer Science (University of East London, 2026) | SQL · Python · Power BI
+**Data Analyst** in London | MSc Computer Science (University of East London, 2026) | SQL · Power BI · Excel · Python
 
 I turn messy operational data into clean, validated reporting that teams can trust.
 
-💼 **Data Analyst Intern @ V-HUB IT Consulting** (May 2026 – present): designed a normalised MySQL database that improved query response time by **30%**, optimised SQL queries that cut manual invoice processing time by **40%**, and built a Power BI invoice dashboard integrating **15+** validated data sources<br>
-🛠️ **Data Analyst Intern @ YVR Technologies, London** (Jun 2025 – Jan 2026): root-cause analysis of production issues that contributed to a **20%** reduction in reported issues<br>
-🏨 **Front Desk Receptionist @ The Bryson Hotel, London**: reconciled 30+ cash and card transactions per shift with zero audit discrepancies<br>
+💼 **Data Analyst Intern (Industrial Placement) @ YVR Technologies, London** (Jun 2025 – Jan 2026): designed a normalised MySQL database that improved query response time by **30%**, optimised SQL queries that cut manual invoice processing time by **40%**, and built a Power BI invoice dashboard integrating **15+** validated data sources<br>
+🏨 **Front Desk Receptionist @ The Bryson Hotel, London** (Jan 2026 – present): reconciled 30+ cash and card transactions per shift with zero audit discrepancies<br>
 🎓 **Dissertation:** Detecting cyber attacks in water distribution systems: Random Forest, SVM and XGBoost on the BATADAL SCADA dataset (**98.53%** accuracy, **0.999** ROC-AUC), with SHAP for explainability<br>
 📜 **Certification:** J.P. Morgan Software Engineering Virtual Experience (Forage)<br>
 🤝 **Looking for:** Data Analyst, MI Analyst and Reporting Analyst roles in the UK<br>
-💬 **Ask me about:** SQL, data modelling, data cleaning & validation, Power BI dashboards, Python, root cause analysis
+💬 **Ask me about:** SQL, data modelling, data cleaning & validation, Power BI dashboards, Excel (Power Query), Python
 
 ## 📂 Projects
 | Project | Tools | Status |
