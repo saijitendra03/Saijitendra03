@@ -1,7 +1,7 @@
 # Hi, I'm Sai 👋
 **Data Analyst** in London | MSc Computer Science (University of East London, 2026) | SQL · Power BI · Excel · Python
 
-I turn messy operational data into clean, validated reporting that teams can trust.
+MSc Computer Science graduate from the University of East London with hands-on experience in data analysis using SQL, Excel, Power BI and Python. Skilled in data cleaning, data validation, dashboard development and trend analysis. Analysed over 525,000 retail transactions to identify key drivers of revenue decline. Strong analytical and problem-solving skills, with the ability to translate complex data into actionable business insights.
 
 💼 **Data Analyst Intern @ V-HUB IT Consulting Services (Remote)** (May 2026 – present): designed a normalised MySQL database that improved query response time by **30%**, optimised SQL queries that cut manual invoice processing time by **40%**, and built a Power BI invoice dashboard integrating **15+** validated data sources<br>
 💼 **Data Analyst (Industrial Placement) @ YVR Technologies, London** (Jun 2025 – Jan 2026): analysed production issue data in Excel and Python that contributed to a **20%** reduction in reported issues, cleaned and validated **10,000+** records across 5+ datasets, and produced 4+ weekly Excel reports and dashboards<br>
