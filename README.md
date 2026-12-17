@@ -3,8 +3,9 @@
 
 I turn messy operational data into clean, validated reporting that teams can trust.
 
-💼 **Data Analyst Intern (Industrial Placement) @ YVR Technologies, London** (Jun 2025 – Jan 2026): designed a normalised MySQL database that improved query response time by **30%**, optimised SQL queries that cut manual invoice processing time by **40%**, and built a Power BI invoice dashboard integrating **15+** validated data sources<br>
-🏨 **Front Desk Receptionist @ The Bryson Hotel, London** (Jan 2026 – present): reconciled 30+ cash and card transactions per shift with zero audit discrepancies<br>
+💼 **Data Analyst Intern @ V-HUB IT Consulting Services (Remote)** (May 2026 – present): designed a normalised MySQL database that improved query response time by **30%**, optimised SQL queries that cut manual invoice processing time by **40%**, and built a Power BI invoice dashboard integrating **15+** validated data sources<br>
+💼 **Data Analyst (Industrial Placement) @ YVR Technologies, London** (Jun 2025 – Jan 2026): analysed production issue data in Excel and Python that contributed to a **20%** reduction in reported issues, cleaned and validated **10,000+** records across 5+ datasets, and produced 4+ weekly Excel reports and dashboards<br>
+🏨 **Front Desk Associate @ The Bryson Hotel, London** (Jul 2024 – present): reconciled 30+ card transactions daily with zero audit discrepancies<br>
 🎓 **Dissertation:** Detecting cyber attacks in water distribution systems: Random Forest, SVM and XGBoost on the BATADAL SCADA dataset (**98.53%** accuracy, **0.999** ROC-AUC), with SHAP for explainability<br>
 📜 **Certification:** J.P. Morgan Software Engineering Virtual Experience (Forage)<br>
 🤝 **Looking for:** Data Analyst, MI Analyst and Reporting Analyst roles in the UK<br>
